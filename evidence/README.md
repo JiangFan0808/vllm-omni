@@ -13,7 +13,9 @@ The harness verifies the Git blob IDs of both full modules before loading them. 
 |15|1|1126.89 / 1188.03|769.48 / 784.17|31.72%|20/20|
 |5|2|468.26 / 663.12|293.38 / 438.42|37.35%|19/20|
 
-The moving square over a gradient is easy for x264 to compress. This increases the fraction of work that AAC overlap can hide. These timings are workload-specific. At concurrency 2 the slowest parallel batch exceeded 1 s. P95 is descriptive given the small sample.
+The moving square over a gradient is easy for x264 to compress. This increases the fraction of work that AAC overlap can hide. These timings are workload-specific. At concurrency 2, the maximum batch wall time was **1072.50 ms serial** (pair 9) and **526.78 ms parallel** (pair 6), using `batch_ms` in [raw.json](raw.json). Only the serial batch exceeded one second. P95 is descriptive given the small sample.
+
+**Regression on random RGB:** In the second run, parallel P50 rose from 2808.95 to 3469.30 ms. Parallel won only 4 of 10 pairs. See [both runs](#high-entropy-sensitivity-check) below.
 
 ## Artifacts and reproduction
 
