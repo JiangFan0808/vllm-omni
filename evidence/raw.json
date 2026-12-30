@@ -1,0 +1,2383 @@
+{
+  "head": "9f5821411246a5f641e9198f93a7ffc18359b784",
+  "python": "3.13.14",
+  "os": "Windows",
+  "logical": 32,
+  "numpy": "2.5.3",
+  "av": "16.1.0",
+  "libs": {
+    "libavutil": [
+      60,
+      8,
+      100
+    ],
+    "libavcodec": [
+      62,
+      11,
+      100
+    ],
+    "libavformat": [
+      62,
+      3,
+      100
+    ],
+    "libavdevice": [
+      62,
+      1,
+      100
+    ],
+    "libavfilter": [
+      11,
+      4,
+      100
+    ],
+    "libswscale": [
+      9,
+      1,
+      100
+    ],
+    "libswresample": [
+      6,
+      1,
+      100
+    ]
+  },
+  "outputs": {
+    "parallel-5s.mp4": {
+      "sha256": "b0c8b849af131ac2ed4f404123e0d38b8a1fb0d5ddace57f6a4af482e0bc72f2",
+      "codecs": [
+        "h264",
+        "aac"
+      ],
+      "frames": 120,
+      "samples": 160768,
+      "rgb_sha256": "7552d15db059edb1487cd341f19526c00be5c0e41beb61f16d49cd4a29dc275d",
+      "audio_sha256": "b9b059eeb6b15e79517513e7361f656c55f46d45ea46bb8999654a5b6facb99b"
+    },
+    "serial-5s.mp4": {
+      "sha256": "b0c8b849af131ac2ed4f404123e0d38b8a1fb0d5ddace57f6a4af482e0bc72f2",
+      "codecs": [
+        "h264",
+        "aac"
+      ],
+      "frames": 120,
+      "samples": 160768,
+      "rgb_sha256": "7552d15db059edb1487cd341f19526c00be5c0e41beb61f16d49cd4a29dc275d",
+      "audio_sha256": "b9b059eeb6b15e79517513e7361f656c55f46d45ea46bb8999654a5b6facb99b"
+    },
+    "parallel-10s.mp4": {
+      "sha256": "2474ec6feb9660c7ca51ff4eb6cda972e8d73eaa02b3737b5b868e58af5fcbaa",
+      "codecs": [
+        "h264",
+        "aac"
+      ],
+      "frames": 240,
+      "samples": 320512,
+      "rgb_sha256": "c68f5daaa9c75d50fb2b77452c397db85b1e2ce3db6c8ee0244b3a28095f0990",
+      "audio_sha256": "e159b6304751a322b813b3ec6083dd1a8fcf2de46215406cff49419103ef0816"
+    },
+    "serial-10s.mp4": {
+      "sha256": "2474ec6feb9660c7ca51ff4eb6cda972e8d73eaa02b3737b5b868e58af5fcbaa",
+      "codecs": [
+        "h264",
+        "aac"
+      ],
+      "frames": 240,
+      "samples": 320512,
+      "rgb_sha256": "c68f5daaa9c75d50fb2b77452c397db85b1e2ce3db6c8ee0244b3a28095f0990",
+      "audio_sha256": "e159b6304751a322b813b3ec6083dd1a8fcf2de46215406cff49419103ef0816"
+    },
+    "parallel-15s.mp4": {
+      "sha256": "1ad0eaa38c2602909e522137f95b104ca714ad188fda4d578d6d7c91e18f7868",
+      "codecs": [
+        "h264",
+        "aac"
+      ],
+      "frames": 360,
+      "samples": 480256,
+      "rgb_sha256": "121c79178f71b757d9d735cbbd8d26cd224da7eca36ef26dc1a0ba6d7cf78d44",
+      "audio_sha256": "5021fb5e0223a83f6f73887bc85d35650c44700279c7d9921ef3ea9f26884253"
+    },
+    "serial-15s.mp4": {
+      "sha256": "1ad0eaa38c2602909e522137f95b104ca714ad188fda4d578d6d7c91e18f7868",
+      "codecs": [
+        "h264",
+        "aac"
+      ],
+      "frames": 360,
+      "samples": 480256,
+      "rgb_sha256": "121c79178f71b757d9d735cbbd8d26cd224da7eca36ef26dc1a0ba6d7cf78d44",
+      "audio_sha256": "5021fb5e0223a83f6f73887bc85d35650c44700279c7d9921ef3ea9f26884253"
+    }
+  },
+  "runs": [
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": -1,
+      "parallel": true,
+      "ms": [
+        247.5983
+      ],
+      "batch_ms": 247.6092,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": -1,
+      "parallel": false,
+      "ms": [
+        388.3907
+      ],
+      "batch_ms": 388.4029,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 0,
+      "parallel": false,
+      "ms": [
+        377.7979
+      ],
+      "batch_ms": 377.8083,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 0,
+      "parallel": true,
+      "ms": [
+        227.4469
+      ],
+      "batch_ms": 227.4586,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 1,
+      "parallel": true,
+      "ms": [
+        233.2698
+      ],
+      "batch_ms": 233.2836,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 1,
+      "parallel": false,
+      "ms": [
+        389.644
+      ],
+      "batch_ms": 389.6573,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 2,
+      "parallel": false,
+      "ms": [
+        383.5513
+      ],
+      "batch_ms": 383.5636,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 2,
+      "parallel": true,
+      "ms": [
+        235.4559
+      ],
+      "batch_ms": 235.465,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 3,
+      "parallel": true,
+      "ms": [
+        224.7495
+      ],
+      "batch_ms": 224.7594,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 3,
+      "parallel": false,
+      "ms": [
+        368.0209
+      ],
+      "batch_ms": 368.0319,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 4,
+      "parallel": false,
+      "ms": [
+        353.6613
+      ],
+      "batch_ms": 353.6726,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 4,
+      "parallel": true,
+      "ms": [
+        310.1228
+      ],
+      "batch_ms": 310.1338,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 5,
+      "parallel": true,
+      "ms": [
+        290.3839
+      ],
+      "batch_ms": 290.3955,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 5,
+      "parallel": false,
+      "ms": [
+        393.1903
+      ],
+      "batch_ms": 393.2091,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 6,
+      "parallel": false,
+      "ms": [
+        1098.2316
+      ],
+      "batch_ms": 1098.2477,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 6,
+      "parallel": true,
+      "ms": [
+        272.3656
+      ],
+      "batch_ms": 272.3773,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 7,
+      "parallel": true,
+      "ms": [
+        277.1927
+      ],
+      "batch_ms": 277.2062,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 7,
+      "parallel": false,
+      "ms": [
+        422.7188
+      ],
+      "batch_ms": 422.7308,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 8,
+      "parallel": false,
+      "ms": [
+        480.0754
+      ],
+      "batch_ms": 480.0875,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 8,
+      "parallel": true,
+      "ms": [
+        280.1796
+      ],
+      "batch_ms": 280.1911,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 9,
+      "parallel": true,
+      "ms": [
+        283.0524
+      ],
+      "batch_ms": 283.0677,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 9,
+      "parallel": false,
+      "ms": [
+        419.3675
+      ],
+      "batch_ms": 419.3777,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 10,
+      "parallel": false,
+      "ms": [
+        418.0379
+      ],
+      "batch_ms": 418.0534,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 10,
+      "parallel": true,
+      "ms": [
+        265.7925
+      ],
+      "batch_ms": 265.805,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 11,
+      "parallel": true,
+      "ms": [
+        264.5773
+      ],
+      "batch_ms": 264.5924,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 11,
+      "parallel": false,
+      "ms": [
+        416.3444
+      ],
+      "batch_ms": 416.3567,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 12,
+      "parallel": false,
+      "ms": [
+        416.0132
+      ],
+      "batch_ms": 416.027,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 12,
+      "parallel": true,
+      "ms": [
+        271.0498
+      ],
+      "batch_ms": 271.0617,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 13,
+      "parallel": true,
+      "ms": [
+        257.5762
+      ],
+      "batch_ms": 257.5941,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 13,
+      "parallel": false,
+      "ms": [
+        429.1239
+      ],
+      "batch_ms": 429.1389,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 14,
+      "parallel": false,
+      "ms": [
+        417.108
+      ],
+      "batch_ms": 417.1187,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 14,
+      "parallel": true,
+      "ms": [
+        257.9799
+      ],
+      "batch_ms": 257.9934,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 15,
+      "parallel": true,
+      "ms": [
+        263.0618
+      ],
+      "batch_ms": 263.0719,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 15,
+      "parallel": false,
+      "ms": [
+        412.8693
+      ],
+      "batch_ms": 412.8825,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 16,
+      "parallel": false,
+      "ms": [
+        573.6411
+      ],
+      "batch_ms": 573.654,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 16,
+      "parallel": true,
+      "ms": [
+        267.9735
+      ],
+      "batch_ms": 267.985,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 17,
+      "parallel": true,
+      "ms": [
+        286.4773
+      ],
+      "batch_ms": 286.4898,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 17,
+      "parallel": false,
+      "ms": [
+        469.8208
+      ],
+      "batch_ms": 469.8319,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 18,
+      "parallel": false,
+      "ms": [
+        422.7021
+      ],
+      "batch_ms": 422.7147,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 18,
+      "parallel": true,
+      "ms": [
+        256.6392
+      ],
+      "batch_ms": 256.6493,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 19,
+      "parallel": true,
+      "ms": [
+        267.623
+      ],
+      "batch_ms": 267.6349,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 1,
+      "pair": 19,
+      "parallel": false,
+      "ms": [
+        408.9971
+      ],
+      "batch_ms": 409.0057,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": -1,
+      "parallel": true,
+      "ms": [
+        303.7729,
+        293.3502
+      ],
+      "batch_ms": 304.1393,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": -1,
+      "parallel": false,
+      "ms": [
+        452.8317,
+        490.8736
+      ],
+      "batch_ms": 491.1633,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 0,
+      "parallel": false,
+      "ms": [
+        472.2256,
+        460.0224
+      ],
+      "batch_ms": 472.375,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 0,
+      "parallel": true,
+      "ms": [
+        311.1141,
+        304.2566
+      ],
+      "batch_ms": 311.2276,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 1,
+      "parallel": true,
+      "ms": [
+        302.8148,
+        294.8311
+      ],
+      "batch_ms": 302.9552,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 1,
+      "parallel": false,
+      "ms": [
+        466.5843,
+        481.1009
+      ],
+      "batch_ms": 481.415,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 2,
+      "parallel": false,
+      "ms": [
+        487.4513,
+        466.5317
+      ],
+      "batch_ms": 487.5847,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 2,
+      "parallel": true,
+      "ms": [
+        335.0193,
+        320.7259
+      ],
+      "batch_ms": 335.1451,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 3,
+      "parallel": true,
+      "ms": [
+        434.1634,
+        422.7966
+      ],
+      "batch_ms": 434.4838,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 3,
+      "parallel": false,
+      "ms": [
+        494.2115,
+        505.7094
+      ],
+      "batch_ms": 506.1621,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 4,
+      "parallel": false,
+      "ms": [
+        613.0455,
+        642.0454
+      ],
+      "batch_ms": 642.3398,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 4,
+      "parallel": true,
+      "ms": [
+        293.3692,
+        282.9548
+      ],
+      "batch_ms": 293.5556,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 5,
+      "parallel": true,
+      "ms": [
+        281.21,
+        289.2785
+      ],
+      "batch_ms": 289.3799,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 5,
+      "parallel": false,
+      "ms": [
+        444.9729,
+        468.3912
+      ],
+      "batch_ms": 468.5028,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 6,
+      "parallel": false,
+      "ms": [
+        468.1231,
+        460.4849
+      ],
+      "batch_ms": 468.5078,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 6,
+      "parallel": true,
+      "ms": [
+        519.3864,
+        526.4136
+      ],
+      "batch_ms": 526.7761,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 7,
+      "parallel": true,
+      "ms": [
+        293.3905,
+        294.7278
+      ],
+      "batch_ms": 294.8246,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 7,
+      "parallel": false,
+      "ms": [
+        431.6793,
+        476.8023
+      ],
+      "batch_ms": 477.1385,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 8,
+      "parallel": false,
+      "ms": [
+        463.7422,
+        445.9957
+      ],
+      "batch_ms": 463.8803,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 8,
+      "parallel": true,
+      "ms": [
+        300.1839,
+        307.937
+      ],
+      "batch_ms": 308.2914,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 9,
+      "parallel": true,
+      "ms": [
+        320.668,
+        310.5592
+      ],
+      "batch_ms": 320.8277,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 9,
+      "parallel": false,
+      "ms": [
+        1063.5747,
+        1072.203
+      ],
+      "batch_ms": 1072.4961,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 10,
+      "parallel": false,
+      "ms": [
+        538.1693,
+        544.3393
+      ],
+      "batch_ms": 544.493,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 10,
+      "parallel": true,
+      "ms": [
+        288.2492,
+        277.0773
+      ],
+      "batch_ms": 288.3578,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 11,
+      "parallel": true,
+      "ms": [
+        293.4826,
+        285.8678
+      ],
+      "batch_ms": 293.5813,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 11,
+      "parallel": false,
+      "ms": [
+        474.076,
+        462.548
+      ],
+      "batch_ms": 474.1739,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 12,
+      "parallel": false,
+      "ms": [
+        453.9632,
+        460.7828
+      ],
+      "batch_ms": 461.0194,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 12,
+      "parallel": true,
+      "ms": [
+        281.5095,
+        293.0257
+      ],
+      "batch_ms": 293.1383,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 13,
+      "parallel": true,
+      "ms": [
+        284.7061,
+        277.637
+      ],
+      "batch_ms": 284.816,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 13,
+      "parallel": false,
+      "ms": [
+        482.9225,
+        471.3717
+      ],
+      "batch_ms": 483.0588,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 14,
+      "parallel": false,
+      "ms": [
+        437.4592,
+        445.2603
+      ],
+      "batch_ms": 445.3493,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 14,
+      "parallel": true,
+      "ms": [
+        283.2329,
+        295.2855
+      ],
+      "batch_ms": 295.5405,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 15,
+      "parallel": true,
+      "ms": [
+        293.5487,
+        302.4723
+      ],
+      "batch_ms": 302.7378,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 15,
+      "parallel": false,
+      "ms": [
+        445.5534,
+        460.0738
+      ],
+      "batch_ms": 460.3156,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 16,
+      "parallel": false,
+      "ms": [
+        469.2865,
+        475.2992
+      ],
+      "batch_ms": 475.563,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 16,
+      "parallel": true,
+      "ms": [
+        289.7615,
+        282.7565
+      ],
+      "batch_ms": 289.8911,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 17,
+      "parallel": true,
+      "ms": [
+        281.018,
+        288.2007
+      ],
+      "batch_ms": 288.3118,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 17,
+      "parallel": false,
+      "ms": [
+        458.8721,
+        467.8603
+      ],
+      "batch_ms": 468.1666,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 18,
+      "parallel": false,
+      "ms": [
+        453.4343,
+        463.2967
+      ],
+      "batch_ms": 463.568,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 18,
+      "parallel": true,
+      "ms": [
+        285.6515,
+        276.7668
+      ],
+      "batch_ms": 286.0458,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 19,
+      "parallel": true,
+      "ms": [
+        291.7511,
+        286.8343
+      ],
+      "batch_ms": 291.8447,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 5,
+      "concurrency": 2,
+      "pair": 19,
+      "parallel": false,
+      "ms": [
+        515.5598,
+        504.3439
+      ],
+      "batch_ms": 515.6764,
+      "match": [
+        true,
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": -1,
+      "parallel": true,
+      "ms": [
+        529.1828
+      ],
+      "batch_ms": 529.1975,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": -1,
+      "parallel": false,
+      "ms": [
+        775.6004
+      ],
+      "batch_ms": 775.6139,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 0,
+      "parallel": false,
+      "ms": [
+        789.9099
+      ],
+      "batch_ms": 789.922,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 0,
+      "parallel": true,
+      "ms": [
+        501.7268
+      ],
+      "batch_ms": 501.7377,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 1,
+      "parallel": true,
+      "ms": [
+        530.2674
+      ],
+      "batch_ms": 530.2822,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 1,
+      "parallel": false,
+      "ms": [
+        765.6109
+      ],
+      "batch_ms": 765.6264,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 2,
+      "parallel": false,
+      "ms": [
+        742.8598
+      ],
+      "batch_ms": 742.8733,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 2,
+      "parallel": true,
+      "ms": [
+        509.6931
+      ],
+      "batch_ms": 509.7043,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 3,
+      "parallel": true,
+      "ms": [
+        505.2238
+      ],
+      "batch_ms": 505.2378,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 3,
+      "parallel": false,
+      "ms": [
+        753.8827
+      ],
+      "batch_ms": 753.8935,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 4,
+      "parallel": false,
+      "ms": [
+        783.0449
+      ],
+      "batch_ms": 783.058,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 4,
+      "parallel": true,
+      "ms": [
+        518.3357
+      ],
+      "batch_ms": 518.3511,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 5,
+      "parallel": true,
+      "ms": [
+        521.8263
+      ],
+      "batch_ms": 521.837,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 5,
+      "parallel": false,
+      "ms": [
+        755.5939
+      ],
+      "batch_ms": 755.6039,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 6,
+      "parallel": false,
+      "ms": [
+        799.6846
+      ],
+      "batch_ms": 799.6977,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 6,
+      "parallel": true,
+      "ms": [
+        498.5242
+      ],
+      "batch_ms": 498.5345,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 7,
+      "parallel": true,
+      "ms": [
+        520.4496
+      ],
+      "batch_ms": 520.4629,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 7,
+      "parallel": false,
+      "ms": [
+        799.0682
+      ],
+      "batch_ms": 799.083,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 8,
+      "parallel": false,
+      "ms": [
+        740.3046
+      ],
+      "batch_ms": 740.3147,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 8,
+      "parallel": true,
+      "ms": [
+        522.7077
+      ],
+      "batch_ms": 522.7208,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 9,
+      "parallel": true,
+      "ms": [
+        535.1314
+      ],
+      "batch_ms": 535.1473,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 9,
+      "parallel": false,
+      "ms": [
+        823.7324
+      ],
+      "batch_ms": 823.7484,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 10,
+      "parallel": false,
+      "ms": [
+        763.9507
+      ],
+      "batch_ms": 763.9643,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 10,
+      "parallel": true,
+      "ms": [
+        502.6165
+      ],
+      "batch_ms": 502.6281,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 11,
+      "parallel": true,
+      "ms": [
+        511.1921
+      ],
+      "batch_ms": 511.2058,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 11,
+      "parallel": false,
+      "ms": [
+        736.6842
+      ],
+      "batch_ms": 736.6958,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 12,
+      "parallel": false,
+      "ms": [
+        797.8639
+      ],
+      "batch_ms": 797.8765,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 12,
+      "parallel": true,
+      "ms": [
+        497.8338
+      ],
+      "batch_ms": 497.8462,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 13,
+      "parallel": true,
+      "ms": [
+        500.8714
+      ],
+      "batch_ms": 500.8813,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 13,
+      "parallel": false,
+      "ms": [
+        768.104
+      ],
+      "batch_ms": 768.1163,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 14,
+      "parallel": false,
+      "ms": [
+        745.7665
+      ],
+      "batch_ms": 745.7814,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 14,
+      "parallel": true,
+      "ms": [
+        512.8972
+      ],
+      "batch_ms": 512.9081,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 15,
+      "parallel": true,
+      "ms": [
+        501.7615
+      ],
+      "batch_ms": 501.7734,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 15,
+      "parallel": false,
+      "ms": [
+        745.6918
+      ],
+      "batch_ms": 745.7032,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 16,
+      "parallel": false,
+      "ms": [
+        760.49
+      ],
+      "batch_ms": 760.5065,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 16,
+      "parallel": true,
+      "ms": [
+        503.5457
+      ],
+      "batch_ms": 503.5594,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 17,
+      "parallel": true,
+      "ms": [
+        517.9908
+      ],
+      "batch_ms": 518.0035,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 17,
+      "parallel": false,
+      "ms": [
+        744.8438
+      ],
+      "batch_ms": 744.8753,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 18,
+      "parallel": false,
+      "ms": [
+        746.2178
+      ],
+      "batch_ms": 746.2281,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 18,
+      "parallel": true,
+      "ms": [
+        498.0134
+      ],
+      "batch_ms": 498.0241,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 19,
+      "parallel": true,
+      "ms": [
+        500.6817
+      ],
+      "batch_ms": 500.6933,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 10,
+      "concurrency": 1,
+      "pair": 19,
+      "parallel": false,
+      "ms": [
+        754.2276
+      ],
+      "batch_ms": 754.2454,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": -1,
+      "parallel": true,
+      "ms": [
+        781.3036
+      ],
+      "batch_ms": 781.3195,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": -1,
+      "parallel": false,
+      "ms": [
+        1124.6198
+      ],
+      "batch_ms": 1124.6349,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 0,
+      "parallel": false,
+      "ms": [
+        1081.1181
+      ],
+      "batch_ms": 1081.1285,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 0,
+      "parallel": true,
+      "ms": [
+        765.4064
+      ],
+      "batch_ms": 765.6329,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 1,
+      "parallel": true,
+      "ms": [
+        762.7071
+      ],
+      "batch_ms": 763.0823,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 1,
+      "parallel": false,
+      "ms": [
+        1073.486
+      ],
+      "batch_ms": 1073.4986,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 2,
+      "parallel": false,
+      "ms": [
+        1139.2048
+      ],
+      "batch_ms": 1139.2161,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 2,
+      "parallel": true,
+      "ms": [
+        757.9263
+      ],
+      "batch_ms": 757.9416,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 3,
+      "parallel": true,
+      "ms": [
+        783.2546
+      ],
+      "batch_ms": 783.5946,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 3,
+      "parallel": false,
+      "ms": [
+        1171.1247
+      ],
+      "batch_ms": 1171.3354,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 4,
+      "parallel": false,
+      "ms": [
+        1101.4164
+      ],
+      "batch_ms": 1101.6349,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 4,
+      "parallel": true,
+      "ms": [
+        775.1197
+      ],
+      "batch_ms": 775.1312,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 5,
+      "parallel": true,
+      "ms": [
+        748.4701
+      ],
+      "batch_ms": 748.7925,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 5,
+      "parallel": false,
+      "ms": [
+        1103.4802
+      ],
+      "batch_ms": 1103.7156,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 6,
+      "parallel": false,
+      "ms": [
+        1132.2464
+      ],
+      "batch_ms": 1132.2576,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 6,
+      "parallel": true,
+      "ms": [
+        769.7152
+      ],
+      "batch_ms": 769.7275,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 7,
+      "parallel": true,
+      "ms": [
+        773.0943
+      ],
+      "batch_ms": 773.1137,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 7,
+      "parallel": false,
+      "ms": [
+        1112.0283
+      ],
+      "batch_ms": 1112.0388,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 8,
+      "parallel": false,
+      "ms": [
+        1122.3189
+      ],
+      "batch_ms": 1122.6526,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 8,
+      "parallel": true,
+      "ms": [
+        769.2535
+      ],
+      "batch_ms": 769.5795,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 9,
+      "parallel": true,
+      "ms": [
+        788.6674
+      ],
+      "batch_ms": 788.6859,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 9,
+      "parallel": false,
+      "ms": [
+        1281.787
+      ],
+      "batch_ms": 1282.0918,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 10,
+      "parallel": false,
+      "ms": [
+        1136.8773
+      ],
+      "batch_ms": 1136.8902,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 10,
+      "parallel": true,
+      "ms": [
+        769.2195
+      ],
+      "batch_ms": 769.232,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 11,
+      "parallel": true,
+      "ms": [
+        771.6254
+      ],
+      "batch_ms": 771.872,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 11,
+      "parallel": false,
+      "ms": [
+        1084.4918
+      ],
+      "batch_ms": 1084.5021,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 12,
+      "parallel": false,
+      "ms": [
+        1111.7879
+      ],
+      "batch_ms": 1111.8069,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 12,
+      "parallel": true,
+      "ms": [
+        731.576
+      ],
+      "batch_ms": 731.8994,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 13,
+      "parallel": true,
+      "ms": [
+        750.5283
+      ],
+      "batch_ms": 750.8346,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 13,
+      "parallel": false,
+      "ms": [
+        1131.4709
+      ],
+      "batch_ms": 1131.8247,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 14,
+      "parallel": false,
+      "ms": [
+        1134.643
+      ],
+      "batch_ms": 1135.0055,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 14,
+      "parallel": true,
+      "ms": [
+        780.6269
+      ],
+      "batch_ms": 780.6418,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 15,
+      "parallel": true,
+      "ms": [
+        737.0434
+      ],
+      "batch_ms": 737.0559,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 15,
+      "parallel": false,
+      "ms": [
+        1148.9357
+      ],
+      "batch_ms": 1148.9484,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 16,
+      "parallel": false,
+      "ms": [
+        1087.5456
+      ],
+      "batch_ms": 1087.971,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 16,
+      "parallel": true,
+      "ms": [
+        776.9682
+      ],
+      "batch_ms": 777.2466,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 17,
+      "parallel": true,
+      "ms": [
+        783.937
+      ],
+      "batch_ms": 784.2031,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 17,
+      "parallel": false,
+      "ms": [
+        1156.0498
+      ],
+      "batch_ms": 1156.3271,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 18,
+      "parallel": false,
+      "ms": [
+        1183.0983
+      ],
+      "batch_ms": 1183.306,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 18,
+      "parallel": true,
+      "ms": [
+        752.0503
+      ],
+      "batch_ms": 752.0608,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 19,
+      "parallel": true,
+      "ms": [
+        775.8346
+      ],
+      "batch_ms": 776.1887,
+      "match": [
+        true
+      ]
+    },
+    {
+      "seconds": 15,
+      "concurrency": 1,
+      "pair": 19,
+      "parallel": false,
+      "ms": [
+        1118.3332
+      ],
+      "batch_ms": 1118.6795,
+      "match": [
+        true
+      ]
+    }
+  ]
+}

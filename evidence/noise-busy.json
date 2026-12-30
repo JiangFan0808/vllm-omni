@@ -1,0 +1,132 @@
+{
+  "head": "9f5821411246a5f641e9198f93a7ffc18359b784",
+  "python": "3.13.14",
+  "os": "Windows",
+  "logical": 32,
+  "numpy": "2.5.3",
+  "av": "16.1.0",
+  "libs": {
+    "libavutil": [
+      60,
+      8,
+      100
+    ],
+    "libavcodec": [
+      62,
+      11,
+      100
+    ],
+    "libavformat": [
+      62,
+      3,
+      100
+    ],
+    "libavdevice": [
+      62,
+      1,
+      100
+    ],
+    "libavfilter": [
+      11,
+      4,
+      100
+    ],
+    "libswscale": [
+      9,
+      1,
+      100
+    ],
+    "libswresample": [
+      6,
+      1,
+      100
+    ]
+  },
+  "outputs": {},
+  "runs": [
+    {
+      "pair": -1,
+      "parallel": true,
+      "ms": 1695.4769,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": -1,
+      "parallel": false,
+      "ms": 2240.0399,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 0,
+      "parallel": false,
+      "ms": 2011.6704,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 0,
+      "parallel": true,
+      "ms": 1461.415,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 1,
+      "parallel": true,
+      "ms": 1506.4248,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 1,
+      "parallel": false,
+      "ms": 5585.7141,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 2,
+      "parallel": false,
+      "ms": 3159.7095,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 2,
+      "parallel": true,
+      "ms": 3082.8348,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 3,
+      "parallel": true,
+      "ms": 2169.9384,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 3,
+      "parallel": false,
+      "ms": 2016.2387,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 4,
+      "parallel": false,
+      "ms": 1514.7964,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 4,
+      "parallel": true,
+      "ms": 1392.1215,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 5,
+      "parallel": true,
+      "ms": 1391.3677,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 5,
+      "parallel": false,
+      "ms": 1511.5046,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    }
+  ]
+}

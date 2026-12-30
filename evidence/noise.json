@@ -1,0 +1,180 @@
+{
+  "head": "9f5821411246a5f641e9198f93a7ffc18359b784",
+  "python": "3.13.14",
+  "os": "Windows",
+  "logical": 32,
+  "numpy": "2.5.3",
+  "av": "16.1.0",
+  "libs": {
+    "libavutil": [
+      60,
+      8,
+      100
+    ],
+    "libavcodec": [
+      62,
+      11,
+      100
+    ],
+    "libavformat": [
+      62,
+      3,
+      100
+    ],
+    "libavdevice": [
+      62,
+      1,
+      100
+    ],
+    "libavfilter": [
+      11,
+      4,
+      100
+    ],
+    "libswscale": [
+      9,
+      1,
+      100
+    ],
+    "libswresample": [
+      6,
+      1,
+      100
+    ]
+  },
+  "outputs": {},
+  "runs": [
+    {
+      "pair": -1,
+      "parallel": true,
+      "ms": 1366.9624,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": -1,
+      "parallel": false,
+      "ms": 1498.5156,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 0,
+      "parallel": false,
+      "ms": 1600.3438,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 0,
+      "parallel": true,
+      "ms": 1418.3303,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 1,
+      "parallel": true,
+      "ms": 1609.9062,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 1,
+      "parallel": false,
+      "ms": 1553.9864,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 2,
+      "parallel": false,
+      "ms": 1574.3223,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 2,
+      "parallel": true,
+      "ms": 2008.5519,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 3,
+      "parallel": true,
+      "ms": 1459.4227,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 3,
+      "parallel": false,
+      "ms": 1965.0729,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 4,
+      "parallel": false,
+      "ms": 1828.586,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 4,
+      "parallel": true,
+      "ms": 3602.5274,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 5,
+      "parallel": true,
+      "ms": 4224.0403,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 5,
+      "parallel": false,
+      "ms": 3652.8198,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 6,
+      "parallel": false,
+      "ms": 5588.4407,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 6,
+      "parallel": true,
+      "ms": 3358.1936,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 7,
+      "parallel": true,
+      "ms": 5495.1102,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 7,
+      "parallel": false,
+      "ms": 3658.3135,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 8,
+      "parallel": false,
+      "ms": 5467.02,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 8,
+      "parallel": true,
+      "ms": 5722.8354,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 9,
+      "parallel": true,
+      "ms": 3580.4085,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    },
+    {
+      "pair": 9,
+      "parallel": false,
+      "ms": 5762.5366,
+      "sha256": "486b34f406068854bfb8121de54f2c93bf2fa5fca3abaecaebfb7136de79f011"
+    }
+  ]
+}
